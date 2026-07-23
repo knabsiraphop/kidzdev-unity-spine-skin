@@ -1,0 +1,27 @@
+{
+  "name": "KidzDev.Unity.SpineSkin.Spine",
+  "rootNamespace": "KidzDev.Unity.SpineSkin",
+  "references": [
+    "KidzDev.Unity.SpineSkin",
+    "UniTask",
+    "spine-unity",
+    "spine-csharp"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "SPINE_SKIN_SUPPORT"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.esotericsoftware.spine.spine-unity",
+      "expression": "",
+      "define": "SPINE_SKIN_SUPPORT"
+    }
+  ],
+  "noEngineReferences": false
+}

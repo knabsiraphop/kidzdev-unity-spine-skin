@@ -1,0 +1,20 @@
+{
+  "name": "com.kidzdev.unity.spine-skin",
+  "version": "0.1.0",
+  "displayName": "KidzDev Unity Spine Skin",
+  "description": "Runtime skin mix-and-match composer for Spine 2D skeletons (SkeletonAnimation/SkeletonGraphic): category-based part swapping, save-friendly loadouts, single-slot attachment swap, and optional atlas repacking with leak-free disposal. Requires a separately-installed, separately-licensed spine-unity runtime (Esoteric's license forbids redistribution) - this package ships zero Spine assets and is inert until spine-unity is present.",
+  "unity": "6000.0",
+  "author": {
+    "name": "KidzDev"
+  },
+  "dependencies": {
+    "com.cysharp.unitask": "2.5.11"
+  },
+  "samples": [
+    {
+      "displayName": "Mix And Match",
+      "description": "SkinComposer wired to a Spine skeleton with UI buttons per category - compose, apply, repack, dispose. Requires spine-unity installed and a Spine skeleton with categorized skins (not bundled - see Samples~/MixAndMatch/README.md).",
+      "path": "Samples~/MixAndMatch"
+    }
+  ]
+}
